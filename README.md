@@ -1,6 +1,6 @@
 # Luana Felicidade Santos Carvalho
 ## Estudante do ensino medio
-### Aluna da senac
+### Aluna do senac
 
 <div align="center">
  <img src="assets/HTML 1.svg" width="50" height="50">
